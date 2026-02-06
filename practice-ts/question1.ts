@@ -1,6 +1,6 @@
 let name1: string 
 let age: number 
-let isCollegeStudent
+let isCollegeStudent: boolean
 
 function printUserInfo(name1: string, age: number, isCollegeStudent: true): void {
     console.log("Name: ", name1)
