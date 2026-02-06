@@ -1,0 +1,18 @@
+TypeScript -
+    When to learn TS?
+        - after js
+    - js with super power ts.
+    - ts -> process -> js
+    - ts = type checker, consistency
+
+    - TypeScript browser ya Node me direct nahi chalta.
+    - Pehle TypeScript → JavaScript me convert hota hai (called Transpilation).
+
+TypeScript 3 main things - 
+    - type checking
+    - better developer experience
+        - autocomplete
+        - intelliSense
+        - early error detection
+        - large protect safety
+    - Transpilation - typescript compiler = tsc
